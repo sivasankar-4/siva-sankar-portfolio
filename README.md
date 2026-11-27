@@ -2,7 +2,7 @@
 
 My personal portfolio: a dark, scroll-driven 3D fly-through of my work.
 
-**Live:** https://muse.ai/s/siva-sankar-portfolio-xmxk6xrcxkxiux01xe/MkmPgEYRN9MLwX9RY1RimdPkKUmgknOcDxIaz_c7Rr0
+**Live:** https://siva-sankar-portfolio-seven.vercel.app/
 
 ## What's inside
 
